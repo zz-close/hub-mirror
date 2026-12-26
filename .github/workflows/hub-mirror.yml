@@ -18,7 +18,7 @@ jobs:
     steps:
       # 1. 切换分支（默认主分支）
       - name: Check out code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
       # 2. 设置 go 环境
       - name: Setup go
         uses: actions/setup-go@v4
